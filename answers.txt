@@ -1,0 +1,24 @@
+1) With a hash table, the complexity is O(1) which is extremely fast especially relative to
+searching with BST's which is O(logn) average case and O(n) worst case. I prefer searching
+with hash tables not only due to speedbut also due to the pre-defined infrastructure that comes
+with dictionaries.
+
+2) The for loop goes through the collective pairs of art piece name and artist name and then
+looks them up in their corresponding BST's which give us their full records that were found from
+the earlier csv dict readers that read artists.csv and artworks.csv. One particular complication
+that came about was when printing the artist/artwork I would get the full record in a format
+that is not very readable and was very messy. This complication came to mind mostly because
+the solution was very clear from the get go, it was to use an __str__ method in both classes!
+
+3) We could have used sorted arrays instead by way of having an artworks and an artists array
+and each element would be a class object and we could perhaps use matching indices, although I can't
+find a utility for the arrays beings sorted, I think that we can get away with using regular 
+dynamic arrays.
+
+4) where X - Artists, Y - Artworks, Z - Artist/Artwork mappings:
+Assuming a balanced BST:
+    Runtime: Z(log(X) + log(Y))
+    Storage: O(X + Y + Z)
+
+5) It took me 5 days, occupying all of the working hours of my day. I tried to update my answers to answers.txt as I implemented a version
+but then changed my mind and reverted to to an older version. It was also difficult to pick up where I left off on a separate day, but I managed!
