@@ -1,4 +1,4 @@
-# Homework 4: Museum Search Engine
+# Museum Search Engine
 
 ## Context
 
